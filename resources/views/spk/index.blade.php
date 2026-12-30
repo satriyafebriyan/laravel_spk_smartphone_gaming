@@ -180,7 +180,7 @@ svg.chart{width:100%;height:auto;display:block;font-size:12px;fill:var(--tx)}
 <section id="about">
  <h1>About</h1><p class="sub">Informasi penelitian.</p>
  <div class="card"><p><b>Satria Febrian Issad</b> (NIM 242520123) · Ujian Akhir Semester Sistem Pendukung Keputusan, T.A 2026/2027-1.</p>
- <p style="margin-top:10px"><b>Implementasi:</b> Laravel (PHP 8.3) + MySQL (Laragon) dengan arsitektur MVC (`AhpService`, `TopsisService`, `DatasetImportService`).</p>
+ <p style="margin-top:10px"><b>Implementasi:</b> Laravel 13 (PHP 8.3) + MySQL (Laragon) dengan arsitektur MVC (<code>AhpService</code>, <code>TopsisService</code>, <code>DatasetImportService</code>).</p>
  <p style="margin-top:10px"><b>Sumber data:</b> spesifikasi dan skor AnTuTu 10 dari PhonesData (phonesdata.com), dikumpulkan 21 November 2026.</p>
  <p style="margin-top:10px"><b>Harga:</b> hasil konversi harga data sumber ke Rupiah memakai kurs tengah Transaksi Bank Indonesia 23 Desember 2026 (USD Rp18.440,00; EUR Rp19.705,91; GBP Rp23.518,39). Lima belas harga Apple, Samsung, dan Google yang jauh di bawah harga rilis diganti dengan harga rilis resmi Amerika Serikat sebelum dikonversi. Angka ini <b>bukan harga jual resmi di Indonesia</b>.</p>
  <p style="margin-top:10px"><b>Bobot:</b> matriks perbandingan AHP merupakan penilaian peneliti, sehingga dapat diubah pada menu Criteria dan tersimpan di database.</p></div>
